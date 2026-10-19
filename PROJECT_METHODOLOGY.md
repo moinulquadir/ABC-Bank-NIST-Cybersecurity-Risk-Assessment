@@ -1,33 +1,21 @@
-# ABC Bank NIST Assessment – Project Methodology
+# Assessment methodology — realism revision
 
-## How I approached the assessment
+ABC Bank is fictional. This is a qualitative portfolio assessment, not actual bank fieldwork. BANK_SCENARIO_AND_SCOPE.md sets the modeled boundary; asset groups, quantities, current controls and observations are illustrative.
 
-I treated ABC Bank as a small U.S. financial institution with customer-facing applications, internal systems, payment services, endpoints, network infrastructure, security tooling and recovery capabilities.
+## Lifecycle and scenario construction
+Identify business service and accountable owner → locate supporting assets/providers → describe actor/event/entry path → identify specific weakness → state business consequence → assess likelihood and impact → identify existing assumed controls and uncertainty → select treatment → test design/operation → assess residual exposure → obtain authorized decision → monitor and reassess.
 
-The basic question throughout the assessment was: **what could go wrong, how serious would it be, what control should reduce the risk, and what evidence would prove that the control is actually working?**
+The 26 logical asset groups and 40 risk scenarios are a scoped selection, not exhaustive discovery. Business risk owners accept consequences; technical custodians operate controls. Avoid assigning all ownership to the security team. Separate related pathways: email payment deception vs malicious attachment, backup mutability vs destructive administrator rights vs missing key recovery. Shared events/dependencies mean ordinal risk scores cannot be summed into financial exposure.
 
-### Assessment lifecycle
+## Scoring
+Horizon: next 12 months. Likelihood Low=1 requires unusual preconditions/limited exposure; Medium=2 is credible with prerequisites; High=3 involves accessible or recurring exposure. These are ordinal judgments, not measured probabilities. Impact Low=1 is limited internal disruption; Medium=2 is contained customer/service effect; High=3 is material sensitive-data disclosure, transaction-integrity loss or critical-service outage. Use the most serious credible consequence. Business owners must challenge the scenario rather than assign High to every asset by default.
 
-**Identify → Analyze → Assess → Treat → Implement → Test → Determine Residual Risk → Report → Monitor → Reassess**
+Score likelihood × impact: Low 1–2; Medium 3–4; High 6; Critical 9. This 3×3 model and appetite are project choices, not NIST mandates. Per-row rationales explain assumptions; no actual incident-frequency, loss amount or assurance confidence is invented.
 
-### 1. Scope
-The scope covers critical banking applications, customer information, identity infrastructure, employee endpoints, network security, monitoring, backup/recovery, ATMs, payment processing, vendors and physical infrastructure.
+Inherent assumes absent controls. Current residual is a conservative unvalidated estimate equal to inherent because no real control operation is verified. Existing controls are described as assumed, not omitted or claimed effective. Verified current residual remains undetermined. Projected residual models a proposed likelihood reduction; impact is normally retained. Privilege controls, encryption or backup improvements do not automatically turn material banking consequences into minor ones. R-002 customer takeover, R-004 payment deception and R-022 DDoS retain Medium projected likelihood due to customer/provider dependencies. Some Low-likelihood/High-impact risks remain Medium even after treatment.
 
-### 2. Asset identification
-Each asset receives an owner, business criticality and data classification. Ownership is important because a risk cannot be effectively managed if nobody is accountable for it.
+## Evidence and testing
+Separate framework facts, repository facts, scenario assumptions, synthetic observations and proposed changes. T-001–T-008 contain simulated examples; T-009/T-010 are unexecuted plans with no invented pass or finding. Samples are judgmental; counts have explicit units and reconciled synthetic populations. No customer assurance derives from workforce sampling. Missing evidence means Not Tested. A documentation deficiency does not prove exploitable connectivity. Distinguish control design, operation, coverage, agent health and evidence sufficiency.
 
-### 3. Risk assessment
-Likelihood and impact are considered separately. Inherent risk represents the exposure before the proposed treatment. Residual risk represents the expected exposure after the improvement is implemented and operating.
-
-### 4. NIST CSF mapping
-Risks and controls are mapped to NIST CSF 2.0 Functions and Categories so that technical issues can be connected to governance, protection, detection, response and recovery activities.
-
-### 5. Control testing
-Testing is documented like an internal security assessment: define the population or sample, identify expected evidence, record what was observed, determine effectiveness, and document the action required when the control is not fully effective.
-
-### 6. Remediation
-Every significant finding has an accountable owner, target timeframe, priority and status. A finding should only be closed after supporting evidence is reviewed and, where appropriate, the control is retested.
-
-## Portfolio disclaimer
-
-ABC Bank is fictional. The assets, risks, evidence samples, test results and findings are simulated for cybersecurity portfolio and interview demonstration purposes. No real bank data, customer information, credentials or confidential material was used.
+## Decisions and follow-up
+Every risk has a treatment backlog row; only eight simulated issues have findings. Risks without findings remain untested hypotheses, not clean audit results. All acceptance/approval/retest/closure decisions remain pending. Reassess after material change or incident and quarterly; follow findings monthly. Independent retesting, business impact review and authorized decision are required before claiming residual improvement.

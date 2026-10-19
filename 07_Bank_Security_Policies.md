@@ -1,5 +1,7 @@
 # ABC Bank — Security Policy Set
 
+> ILLUSTRATIVE — fictional ABC Bank; no real bank testing or approval performed. Existing numerical results are simulated. Policy approval is pending.
+
 These are portfolio-level policy documents. They are intentionally written as practical bank policy summaries rather than pretending to be legal or regulatory documents.
 
 ## POL-01 Information Security Policy
@@ -184,3 +186,34 @@ Personnel shall receive security awareness training appropriate to their roles.
 A control exception shall not be treated as an informal waiver. Exceptions must document the affected asset, risk, business justification, compensating control, owner, expiration date and approval.
 
 **NIST mapping:** GV.RM, ID.RA; PM-1, RA-3.
+
+## Document control and proposed operating standards
+
+All policies are draft v1.0, effective only on approval. CISO coordinates annual/material-change review; Executive Risk Committee recommends and Board Risk Committee approves the policy set. Owners retain version history and staff communications. POL-10 exceptions require affected assets, rationale, safeguards, business owner, expiry and authorized approval under the charter. No policy is actually approved in this portfolio.
+
+Proposed scenario standards: remove terminated-user access at termination, emergency disablement immediately on notice; quarterly business-owner access certification; MFA enforced for all privileged and remote human access, with controlled break-glass use and next-business-day review. Scan internet-facing and critical systems weekly and after material change, others monthly. Remediate actively exploited or critical internet-facing vulnerabilities within 72 hours, other critical within 14 days and high within 30 days of validation; contain sooner when needed. These internal targets require business/change review and do not replace legal obligations.
+
+Critical logs require daily freshness checks, synchronized timestamps and an assumed 90-day searchable/one-year retained history pending Legal approval. Keep audit evidence in a restricted repository for a proposed one-year exercise period; real retention follows approved obligations and holds. Critical backups run at least daily with monitored failures, separated administration and immutable copies; business-approved RPO may require more frequent capture. Test critical restores quarterly and integrated DR annually, plus after major changes. Target recovery values in inventory are assumptions awaiting BIA. Evidence is sanitized before any public sharing.
+
+## POL-11 Configuration, Network and Change Security
+Owner: Network/Infrastructure. Maintain approved baselines and diagrams; deny unauthorized paths, minimize exposed services, document rule business owners and expirations, review rules quarterly and approve changes with test/rollback evidence. Monitor configuration drift monthly. Changes affecting critical services require business impact review. References: PR.PS-01, PR.IR-01/03; CM-2, CM-3, CM-6, SC-7, SC-5.
+
+## POL-12 Payment Access and Segregation of Duties
+Owner: Payments Manager. Separate payment initiation, approval and administration. Reject self-approval, independently verify high-risk role changes and retain transaction-control evidence; review conflicting roles quarterly. Test with synthetic transactions in a segregated environment. References: PR.AA-05; AC-5, AC-6.
+
+## POL-13 Physical and Environmental Security
+Owner: Facilities. Approve and revoke badges with employment/role changes, review quarterly, escort visitors, and monitor power, fire and environmental controls. Test redundant power and alerting under approved maintenance plans. References: PR.AA-06, PR.IR-02; PE-2, PE-3, PE-9, PE-11, PE-14.
+
+## POL-14 Secure Development
+Owner: AppSec. Require threat review, peer review, dependency checks and application testing before production release; test negative authorization and input handling, protect secrets and require independent release approval. Track exceptions with risk and expiry. References: PR.PS-06; SA-11, SI-10, AC-3.
+
+## POL-15 Independent Assurance
+Owner: Head of Internal Audit; approver: Audit Committee. Maintain a risk-based assurance plan, independence, documented scope, complete populations, reproducible tests, reviewed workpapers and evidence-led follow-up. Management owns corrective actions; Audit verifies closure. Report unresolved high exposures independently. References: ID.IM-01, GV.OV-03; CA-2, CA-5, CA-7 (management monitoring remains separate).
+
+## Scenario-specific standards supplement
+
+Draft requirements; no approval implied. POL-02 covers workforce and customer authentication separately: customer recovery proofing, session invalidation, sensitive-action step-up and support overrides require Digital Banking approval and sandbox assurance; workforce enrollment evidence cannot satisfy customer tests. Restrict third-party SaaS consent and privileged app grants; review at least quarterly and on material change.
+
+POL-12 requires payment workflow role separation, independent verification of beneficiary changes, processing limits, unique instruction identifiers, acknowledgement/settlement reconciliation and documented ambiguous-status handling before retry. A second approver must validate independent source information, not merely repeat the same potentially compromised email.
+
+POL-11 requires certificate ownership, expiry monitoring and tested renewal access plus actual carrier-path diversity verification. POL-07 requires independent key-recovery custody, clean recovery verification and transaction reconciliation; successful backup encryption is insufficient if recovery keys are unavailable. POL-08 requires complementary bank/provider controls, subservice dependencies, material-issue follow-up and a feasible exit plan. All stated frequencies and response goals are proposed internal choices.

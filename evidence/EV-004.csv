@@ -1,0 +1,2 @@
+Evidence ID,Synthetic Item ID,Expected,Illustrative Observed,Result,Finding ID,Provenance
+EV-004,SIM-T-004-SUMMARY,Immutable/isolated copy cannot be altered by production admin; restore integrity and business RTO/RPO pass.,"One critical chain lacks immutable copy; ineffective for affected application, synthetic.",Exception,F-004,Fabricated portfolio summary; no item-level export exists

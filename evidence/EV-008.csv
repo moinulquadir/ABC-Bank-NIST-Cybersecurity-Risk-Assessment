@@ -1,0 +1,2 @@
+Evidence ID,Synthetic Item ID,Expected,Illustrative Observed,Result,Finding ID,Provenance
+EV-008,SIM-T-008-SUMMARY,Approved control/workpaper criteria; scenario assumption,Deposit service recovered in 6h20m vs 4h RTO; data loss 12m vs 15m RPO,Exception,F-008,Fabricated portfolio summary; no item-level export exists

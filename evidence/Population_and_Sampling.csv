@@ -1,0 +1,9 @@
+Test ID,Population,Selection,Observed Scenario,Conclusion Limit
+T-001,28 privileged identities and 45 VPN identities; overlap must be deduplicated,25 risk-selected identities,23 pass; 2 fail,Cannot infer customer CIAM or full workforce rate
+T-002,160 managed hosts; sampling scope Windows/Linux endpoints,30 exposure/age-selected hosts,27 timely; 3 overdue,Cannot estimate whole-bank compliance from judgmental sample
+T-003,160 managed hosts = 110 laptops + 50 servers,Full synthetic population reconciliation,150 healthy + 6 stale + 4 missing = 160,Does not cover ATM embedded devices or all non-host asset types
+T-004,5 critical service backup chains assumed,1 deposit database chain,1 missing immutable copy,No conclusion on other 4 chains; inspect all for closure
+T-005,100 firewall rules,Full synthetic documentation review,92 documented; 8 missing documentation,Documentation gap does not prove prohibited path reachable
+T-006,150 workforce identities plus service identities; entitlement population not quantified,40 user-role entitlements,37 appropriate; 3 inappropriate,One user may hold multiple entitlements; denominator is entitlements
+T-007,20 required source integrations,Full synthetic integration reconciliation,18 onboarded; 2 absent,Source count differs from 26 asset groups; ingestion does not prove detection
+T-008,Critical deposit-service recovery SVC-01,One integrated isolated exercise,6h20m vs 4h RTO; 12m vs 15m RPO,Synthetic single exercise; no provider recovery or bank-wide DR assurance

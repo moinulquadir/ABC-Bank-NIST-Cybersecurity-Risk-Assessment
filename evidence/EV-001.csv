@@ -1,0 +1,26 @@
+Evidence ID,Synthetic Item ID,Expected,Illustrative Observed,Result,Finding ID,Provenance
+EV-001,SIM-T-001-001,Meets workpaper requirement,Meets requirement,Pass,,Fabricated portfolio example; not system export
+EV-001,SIM-T-001-002,Meets workpaper requirement,Meets requirement,Pass,,Fabricated portfolio example; not system export
+EV-001,SIM-T-001-003,Meets workpaper requirement,Meets requirement,Pass,,Fabricated portfolio example; not system export
+EV-001,SIM-T-001-004,Meets workpaper requirement,Meets requirement,Pass,,Fabricated portfolio example; not system export
+EV-001,SIM-T-001-005,Meets workpaper requirement,Meets requirement,Pass,,Fabricated portfolio example; not system export
+EV-001,SIM-T-001-006,Meets workpaper requirement,Meets requirement,Pass,,Fabricated portfolio example; not system export
+EV-001,SIM-T-001-007,Meets workpaper requirement,Meets requirement,Pass,,Fabricated portfolio example; not system export
+EV-001,SIM-T-001-008,Meets workpaper requirement,Meets requirement,Pass,,Fabricated portfolio example; not system export
+EV-001,SIM-T-001-009,Meets workpaper requirement,Meets requirement,Pass,,Fabricated portfolio example; not system export
+EV-001,SIM-T-001-010,Meets workpaper requirement,Meets requirement,Pass,,Fabricated portfolio example; not system export
+EV-001,SIM-T-001-011,Meets workpaper requirement,Meets requirement,Pass,,Fabricated portfolio example; not system export
+EV-001,SIM-T-001-012,Meets workpaper requirement,Meets requirement,Pass,,Fabricated portfolio example; not system export
+EV-001,SIM-T-001-013,Meets workpaper requirement,Meets requirement,Pass,,Fabricated portfolio example; not system export
+EV-001,SIM-T-001-014,Meets workpaper requirement,Meets requirement,Pass,,Fabricated portfolio example; not system export
+EV-001,SIM-T-001-015,Meets workpaper requirement,Meets requirement,Pass,,Fabricated portfolio example; not system export
+EV-001,SIM-T-001-016,Meets workpaper requirement,Meets requirement,Pass,,Fabricated portfolio example; not system export
+EV-001,SIM-T-001-017,Meets workpaper requirement,Meets requirement,Pass,,Fabricated portfolio example; not system export
+EV-001,SIM-T-001-018,Meets workpaper requirement,Meets requirement,Pass,,Fabricated portfolio example; not system export
+EV-001,SIM-T-001-019,Meets workpaper requirement,Meets requirement,Pass,,Fabricated portfolio example; not system export
+EV-001,SIM-T-001-020,Meets workpaper requirement,Meets requirement,Pass,,Fabricated portfolio example; not system export
+EV-001,SIM-T-001-021,Meets workpaper requirement,Meets requirement,Pass,,Fabricated portfolio example; not system export
+EV-001,SIM-T-001-022,Meets workpaper requirement,Meets requirement,Pass,,Fabricated portfolio example; not system export
+EV-001,SIM-T-001-023,Meets workpaper requirement,Meets requirement,Pass,,Fabricated portfolio example; not system export
+EV-001,SIM-T-001-024,Meets workpaper requirement,Exception; see finding,Fail,F-001,Fabricated portfolio example; not system export
+EV-001,SIM-T-001-025,Meets workpaper requirement,Exception; see finding,Fail,F-001,Fabricated portfolio example; not system export

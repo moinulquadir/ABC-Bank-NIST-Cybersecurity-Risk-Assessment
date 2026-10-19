@@ -3,6 +3,8 @@ Govern,GV.OC Organizational Context,Define mission stakeholders and risk context
 Govern,GV.RM Risk Management Strategy,Define risk objectives,Risk appetite tolerance escalation and acceptance criteria
 Govern,GV.RR Roles Responsibilities & Authorities,Assign cybersecurity responsibilities,Asset risk and control owners
 Govern,GV.SC Cybersecurity Supply Chain Risk Management,Manage third-party cyber risk,Vendor classification and assessments
+Govern,GV.PO Policy,Establish and maintain policy,Versioned approval communication exceptions and annual review
+Govern,GV.OV Oversight,Evaluate security risk performance,Risk committee metrics challenge and corrective action
 Identify,ID.AM Asset Management,Identify and manage assets,Inventory systems data users services and facilities
 Identify,ID.RA Risk Assessment,Identify analyze and prioritize cyber risks,Risk register likelihood impact and prioritization
 Identify,ID.IM Improvement,Improve based on lessons learned,Track audits incidents tests and remediation

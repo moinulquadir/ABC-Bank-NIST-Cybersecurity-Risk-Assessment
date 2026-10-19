@@ -1,5 +1,7 @@
 # ABC Bank — Control Testing and Evidence Guide
 
+> ILLUSTRATIVE — fictional ABC Bank; no real bank testing or approval performed. Existing numerical results are simulated. Policy approval is pending.
+
 ## Testing principle
 
 The tester should not simply ask whether a control exists. The test should determine:
@@ -156,3 +158,10 @@ Avoid using screenshots alone when a system-generated report or export is availa
 **Third line:** Internal Audit provides independent assurance.
 
 Internal Audit should not be the owner of the control it independently tests.
+
+## Reproducible execution and limitations
+
+Use audit/workpapers/T-001.md through T-010.md for population definitions, steps, thresholds, simulated observations and retest gates. The evidence folder is entirely fabricated, with three item-level sample examples and five summaries. Percentages in the original tests are scenario values, not actual bank measurements. All ten tests remain unexecuted in a real environment; all eight findings remain open. Do not infer enterprise effectiveness from judgmental samples. No interview, scan, authentication attempt or restore was actually performed.
+
+
+Realism revision: workforce T-001 concerns R-008, not customer authentication. T-003 uses 160 hosts (150 healthy, 6 stale, 4 missing). T-008 records a synthetic 6h20m deposit recovery against 4h RTO and 12m loss against 15m RPO. T-009/T-010 are plans only. Consult the workpapers and population register for current scoped details.

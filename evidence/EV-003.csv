@@ -1,0 +1,2 @@
+Evidence ID,Synthetic Item ID,Expected,Illustrative Observed,Result,Finding ID,Provenance
+EV-003,SIM-T-003-SUMMARY,Approved control/workpaper criteria; scenario assumption,156/160 installed (97.5%); 150/160 healthy (93.75%),Exception,F-003,Fabricated portfolio summary; no item-level export exists

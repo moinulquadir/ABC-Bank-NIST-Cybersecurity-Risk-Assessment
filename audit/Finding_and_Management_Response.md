@@ -1,0 +1,5 @@
+# Illustrative finding F-004: backup immutability gap
+
+Criteria: POL-07, BCP-01, PR.DS-11 and CP-9 require protected restorable backup capability in the proposed scenario. Condition: one critical database backup chain lacks an immutable copy in simulated T-004. Cause: incomplete architecture/exception ownership is a hypothesis, not a verified root cause. Effect: ransomware or administrator compromise could destroy recovery copies and prolong customer-service outage. Extent: one illustrative chain; other critical chains need testing. Priority Critical; related R-001 current High; rating systems measure different decisions.
+
+Recommendation: scope all critical chains; implement isolated immutable copies and separate administration through approved change; test deletion resistance, clean restore integrity and business recovery objectives. Proposed owner Infrastructure Manager, scenario due 2026-12-03. Management response/actual business risk owner/budget: pending. Supporting real evidence: none. Retest T-004 and residual review required; status Open. This draft is not signed or accepted.

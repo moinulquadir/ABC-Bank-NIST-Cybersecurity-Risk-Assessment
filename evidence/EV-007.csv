@@ -1,0 +1,2 @@
+Evidence ID,Synthetic Item ID,Expected,Illustrative Observed,Result,Finding ID,Provenance
+EV-007,SIM-T-007-SUMMARY,All required critical sources current; event parse and alert path successful; documented retention and access approved.,"18/20 onboarded; two missing; partially effective, synthetic.",Exception,F-007,Fabricated portfolio summary; no item-level export exists

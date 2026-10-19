@@ -1,0 +1,2 @@
+Evidence ID,Synthetic Item ID,Expected,Illustrative Observed,Result,Finding ID,Provenance
+EV-005,SIM-T-005-SUMMARY,Every retained rule approved and current; prohibited critical-zone paths denied; intended banking flow works.,"92/100 documented; eight undocumented; partially effective, synthetic.",Exception,F-005,Fabricated portfolio summary; no item-level export exists
