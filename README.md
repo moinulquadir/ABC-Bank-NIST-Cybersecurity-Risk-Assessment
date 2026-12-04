@@ -1,54 +1,47 @@
-# ABC Bank – NIST Cybersecurity Risk Assessment
+# ABC Bank – NIST CSF 2.0 Cybersecurity Risk Assessment
 
-A hypothetical cybersecurity risk assessment portfolio project for a small U.S. financial institution, using the NIST Cybersecurity Framework (CSF) 2.0.
+A self-directed portfolio project: a qualitative cybersecurity risk assessment and control-testing exercise for a **fictional** small U.S. retail bank, using the NIST Cybersecurity Framework (CSF) 2.0, with control references to NIST SP 800-53 Rev. 5.
 
-## Project purpose
-This project demonstrates a practical risk-management lifecycle:
-**Identify → Analyze → Assess → Assign Owner → Select Treatment → Implement Control → Test → Determine Residual Risk → Management Review → Monitor → Remediate/Reassess**
+> ABC Bank, its systems, providers, test results and evidence are invented for practice. No real bank data was used and no real testing was performed.
 
-## Included artifacts
-- Asset inventory with 26 contextualized logical banking/support asset groups
-- 40-scenario cybersecurity risk register
-- NIST CSF 2.0 category mapping
-- Control tests with evidence, results and findings
-- Remediation findings with owners, priorities and due dates
+## Scenario
 
-## Key risk themes
-- Identity and privileged-access weaknesses
-- Endpoint patching and EDR coverage
-- Backup immutability and recovery testing
-- SIEM logging and detection coverage
-- Firewall and network segmentation
-- Third-party access and supply-chain risk
-- Vulnerability-management coverage
-- Disaster-recovery readiness
+A five-branch retail bank with about 150 staff, 110 laptops, 50 servers and 12 ATMs. Core banking, the deposit database and payment operations run in a colocation facility. Online banking, payment connectivity, email and SOC monitoring are outsourced to four (fictional) providers.
 
-## Disclaimer
-ABC Bank is fictional. No real customer, employee, financial or confidential information is used. This repository is a cybersecurity portfolio project and does not represent work performed for a real bank.
+## What I did
 
-## Related ISO 27001 Portfolio Project
-The ISO/IEC 27001:2022 software-company ISMS project has been separated into its own repository:
+1. **Scoped the assessment** – defined business services, 26 asset groups and their dependencies ([scenario](BANK_SCENARIO_AND_SCOPE.md), [asset inventory](01_Asset_Inventory.csv)).
+2. **Built a risk register** – 40 risk scenarios with owners, likelihood/impact ratings and treatment decisions ([risk register](02_Risk_Register.csv), [methodology](PROJECT_METHODOLOGY.md)).
+3. **Mapped to NIST CSF 2.0** – current vs. target profile for selected outcomes across all six Functions ([mapping](03_NIST_CSF_2.0_Mapping.csv), [profiles](11_Current_Target_Profiles.csv)).
+4. **Designed and documented control tests** – 10 workpapers covering population, sample selection, test steps and pass/fail criteria; 8 executed against simulated data, 2 written as test plans only ([workpapers](audit/workpapers/), [sampling](evidence/Population_and_Sampling.csv)).
+5. **Reported findings and remediation** – 8 findings with owners, priorities and due dates ([remediation plan](05_Remediation_Plan.csv), [finding and management response](audit/Finding_and_Management_Response.md), [follow-up tracker](audit/Follow_Up_Tracker.csv)).
+6. **Wrote supporting governance** – policy summaries, control procedures, a business impact analysis and a provider shared-responsibility register.
 
-**Northstar Software Labs — ISO/IEC 27001:2022 ISMS Portfolio Project**  
-https://github.com/moinulquadir/Northstar-Software-ISO27001-ISMS
+## Key findings (simulated)
 
-The two repositories are intentionally separate so that the banking NIST assessment and SaaS ISO 27001 ISMS can each be reviewed as an independent GRC portfolio project.
+| ID | Finding | Priority |
+|---|---|---|
+| F-001 | 2 of 25 sampled privileged/remote accounts not enforcing MFA | Critical |
+| F-004 | One critical backup chain not immutable | Critical |
+| F-002 | 3 of 30 sampled laptops past patch SLA | High |
+| F-003 | 4 of 160 hosts missing EDR; 6 reporting stale | High |
+| F-006 | Exceptions found in access recertification | High |
+| F-007 | Critical systems not sending logs to SIEM | High |
+| F-008 | Deposit-service recovery took 6h20m vs. 4h RTO | High |
+| F-005 | Undocumented and expired firewall rules | Medium |
 
-## Complete portfolio review path
+Summary report: [10_Risk_Assessment_Report.md](10_Risk_Assessment_Report.md)
 
-**All bank assets, risks, results and evidence are illustrative. No bank testing or approvals occurred.** Repository facts and cited NIST framework content are the only verified source facts.
+## Skills demonstrated
 
-1. Read [governance charter](00_Governance_Charter.md), [methodology](PROJECT_METHODOLOGY.md) and [risk assessment](10_Risk_Assessment_Report.md).
-2. Explore the original 26 asset groups and 40 risks in the expanded inventory/register CSVs.
-3. Compare [Current and Target Profiles](11_Current_Target_Profiles.csv), [scope](11_Profile_Scope.md) and [profile actions](14_Profile_Action_Plan.csv).
-4. Trace [risk/control mappings](12_Control_Traceability.csv), policies, procedures and [residual decisions](13_Residual_Risk_Review.csv).
-5. Review [all-risk treatment backlog](15_Risk_Treatment_Backlog.csv), ten test workpapers (eight simulated examples and two unexecuted plans) and clearly labeled [synthetic evidence](evidence/README.md).
-6. Follow [audit lifecycle](audit/Audit_Plan_and_Follow_Up.md), [open follow-up tracker](audit/Follow_Up_Tracker.csv), management response and risk-acceptance template.
+NIST CSF 2.0 · NIST SP 800-53 Rev. 5 · risk assessment and scoring · control testing and sampling · audit workpapers · findings and remediation tracking · business impact analysis · third-party risk
 
-The scoped Profile covers selected outcomes in all six CSF 2.0 Functions and 22 Categories; it is not a complete Core assessment. SP 800-53 Rev. 5 references are tailored implementation relationships, not an official equivalence crosswalk. See [source and mapping notes](REFERENCES_AND_MAPPING_NOTES.md). Current risk is not reduced merely because treatment is planned. Preserve this distinction when presenting the work in interviews.
+## Limitations
 
-This project demonstrates preparation of simulated GRC artifacts; it does not claim employment, bank compliance, independently verified control effectiveness or a real audit engagement. The separate Northstar ISO project remains unchanged.
+- Ratings are my qualitative judgments on a fictional scenario, not measured probabilities.
+- The CSF profile covers selected outcomes, not a full assessment.
+- SP 800-53 references are my own mapping, not an official crosswalk.
 
-## Start with the revised banking model
+## Related project
 
-Read [realism review](REALISM_REVIEW.md), [bank scenario](BANK_SCENARIO_AND_SCOPE.md), [business impact and recovery](16_Business_Impact_and_Recovery.csv) and [provider responsibilities](17_Provider_Responsibility_Register.csv). The current draft has 26 logical asset groups, 40 specific risk scenarios, eight illustrative tests/findings and two additional unexecuted test plans. Asset quantities are coherent assumptions, not discovered bank facts. Legacy asset names are retained for traceability.
+[Northstar Software Labs – ISO/IEC 27001:2022 ISMS](https://github.com/moinulquadir/Northstar-Software-ISO27001-ISMS)

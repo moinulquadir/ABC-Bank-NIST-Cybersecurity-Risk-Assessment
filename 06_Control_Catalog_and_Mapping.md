@@ -62,7 +62,7 @@ A policy states management's requirement. A standard defines the minimum technic
 
 ## Catalog completion and reference corrections
 
-The original 23 controls remain in scope. The following controls fill gaps in the original catalog. Policy titles previously naming an absent standard are governed by POL-02 for IAM, POL-03 for logging, POL-04 for patching, POL-05 for data, POL-07 for backup, POL-10 for risk exceptions, POL-11 for configuration/network, POL-13 for physical, POL-14 for SDLC and POL-15 for assurance. All are drafts.
+The following controls extend the catalog above. Policy titles previously naming an absent standard are governed by POL-02 for IAM, POL-03 for logging, POL-04 for patching, POL-05 for data, POL-07 for backup, POL-10 for risk exceptions, POL-11 for configuration/network, POL-13 for physical, POL-14 for SDLC and POL-15 for assurance. All are drafts.
 
 | ID | Requirement | CSF outcome | SP 800-53 Rev. 5 | Policy / procedure | Owner / evidence |
 |---|---|---|---|---|---|
@@ -76,7 +76,7 @@ The original 23 controls remain in scope. The following controls fill gaps in th
 
 For PHY-01 use PR.AA-06 for access and PR.IR-02 for environment. For AUD-01 use ID.IM-01 and GV.OV-03 with CA-2/CA-7; Audit does not operate continuous monitoring. DATA-02 additionally references SC-28 for at-rest protection. BCP-02 adds CP-4 for exercises. Enrollment screenshots alone do not prove MFA enforcement. All original category-level mappings are broad context; 12_Control_Traceability.csv and the scoped Profile provide selected subcategories.
 
-## Realism revision: additional controls
+## Additional controls
 
 | ID | Implementation | CSF relationship | SP 800-53 Rev. 5 | Policy / procedure | Evidence required |
 |---|---|---|---|---|---|

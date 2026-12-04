@@ -1,4 +1,4 @@
-# Assessment methodology — realism revision
+# Assessment methodology
 
 ABC Bank is fictional. This is a qualitative portfolio assessment, not actual bank fieldwork. BANK_SCENARIO_AND_SCOPE.md sets the modeled boundary; asset groups, quantities, current controls and observations are illustrative.
 
