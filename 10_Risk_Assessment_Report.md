@@ -1,18 +1,33 @@
-# Risk assessment — realistic fictional bank scenario
+# ABC Bank – Risk Assessment Summary Report
 
-ILLUSTRATIVE. No real bank operation, evidence or approval is verified. Scenario date 2026-10-19.
+*Portfolio exercise on a fictional bank. All results are simulated.*
 
-## Scope and conclusions
-26 logical asset groups support deposit ledger, digital banking, payments, ATMs, customer documents and security operations. The 40 risks include the original 30 IDs plus ten missing dependency/workflow scenarios. Inherent/conservative current distribution: {'High': 30, 'Critical': 4, 'Medium': 6}. These counts are prioritization aids, not an enterprise loss total or assurance opinion. Current control effectiveness is unverified; projected reductions require independent tests and owner decision.
+## Scope
 
-The key correlated pathways are workforce remote entry → privileged management → banking services, customer CIAM/recovery → unauthorized account access, and primary-service loss → backup/key/recovery dependency failure. Control-service risks now identify protected assets. Governance records are no longer confused with production gateways. A BIA assigns distinct service recovery windows; provider responsibilities and bank controls are explicit.
+26 asset groups supporting deposits, online and mobile banking, payments, ATMs, customer documents and security operations. Assessment horizon: 12 months. Framework: NIST CSF 2.0, with control references to NIST SP 800-53 Rev. 5.
 
-## First treatment wave
-1. Resolve the two synthetic workforce MFA exceptions (R-008/F-001) and validate privileged entitlements. Customer account recovery remains separate R-002/R-035 and untested T-009.
-2. Protect the deposit backup chain (R-001/F-004), separate destructive privileges (R-027), and verify key recovery (R-039). Test the complete recovery path, not just job status.
-3. Correct four absent and six stale EDR agents, three sampled patch exceptions, and two missing critical log-source integrations. Scope population reconciliation before asserting percentage coverage.
-4. Rehearse deposit recovery: fictional 6h20m actual vs proposed 4h RTO fails; fictional 12m data loss vs 15m RPO passes. Fix sequencing and capacity and retest. Neither value is real measurement.
-5. Validate payment dual control, beneficiary-change verification and timeout/retry reconciliation in sandbox T-010. Obtain provider assurance and bank complementary-control evidence; no real payment testing is authorized.
+## Overall conclusion
 
-## Decision and limitations
-Board/CRO approvals, funding, real BIA and legal applicability remain pending. Verify actual architecture, complete inventories, control operation, provider contracts and threat context before production use. Risk priorities and scenario dates are internal assumptions; no regulator deadline or compliance status is asserted. No finding is closed, no risk accepted and no implementation claimed. Full scope, scoring, owners and dependencies are in the linked register, methodology, BIA and provider register.
+The 40 risk scenarios are rated 4 Critical, 30 High and 6 Medium (inherent). Ratings are inherent because current controls were not tested enough to give them credit. Three risk paths matter most:
+
+1. Remote workforce access → privileged administration → core banking systems
+2. Customer login and account recovery → unauthorized account access
+3. Loss of a primary service → failed backup or recovery
+
+## Test results
+
+8 controls were tested against simulated data; 2 tests are planned but not executed (customer authentication T-009, payment authorization T-010). All 8 tested controls produced findings (see [remediation plan](05_Remediation_Plan.csv)).
+
+## Recommended first actions
+
+1. **MFA (F-001):** remove the two MFA exclusions on privileged/remote accounts and retest.
+2. **Backups (F-004):** make the deposit backup chain immutable, separate backup administration, and run a full restore test.
+3. **Endpoint coverage (F-002, F-003):** fix missing and stale EDR agents and overdue patches; confirm full host population before reporting coverage percentages.
+4. **Logging (F-007):** onboard the missing critical log sources to the SIEM.
+5. **Recovery (F-008):** fix startup sequencing and capacity so deposit recovery meets the 4-hour RTO, then rerun the test.
+
+## Open items
+
+- Customer authentication and payment-integrity tests (T-009, T-010) still to be executed.
+- Risk ratings should be revisited after remediation and retesting.
+- Provider assurance reports (e.g., SOC reports) to be obtained for the four outsourced services.

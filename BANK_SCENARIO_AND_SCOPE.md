@@ -1,6 +1,6 @@
-# ABC Bank operating model — realism revision
+# ABC Bank operating model
 
-**ILLUSTRATIVE DESIGN.** Every number, location, weakness and test result below is invented for this portfolio. No real bank, vendor, scan or control operation was verified. Original asset and risk IDs are preserved; meanings are refined with legacy names retained in the inventory.
+**ILLUSTRATIVE DESIGN.** Every number, location, weakness and test result below is invented for this portfolio. No real bank, vendor, scan or control operation was verified.
 
 ## Operating boundary
 Assume a small retail bank with five branches, 150 workforce identities/mailboxes, 110 managed laptops, 50 managed Windows/Linux servers and 12 ATM terminals. The 160-host EDR/scanner population excludes ATM embedded devices, network appliances, SaaS and offline recovery kits; those need separate controls. Only a subset of server roles is itemized in the logical inventory: 26 rows are service/asset groups, not a complete hardware CMDB or a count of 26 devices. Customer-account volume and balance-sheet size are intentionally unspecified.
@@ -14,7 +14,7 @@ The bank operates its core ledger, deposit database, workforce identity, payment
 - Operational dependencies and recovery dependencies are separate. Recovery kits, independent backup administration and out-of-band access address circular dependency risks. DNS/firewalls/directory recovery order must be rehearsed; arrows do not establish proven recoverability.
 - A facility or carrier has no transaction-data RPO. Configuration RPO is labeled separately from service-data RPO. These planning objectives are subject to BIA and feasibility review.
 
-## Evidence status vocabulary
-Verified repository fact: file or metadata read from GitHub. Authoritative framework fact: cited NIST/FFIEC guidance. Scenario assumption: fictional architecture, counts or controls. Simulated observation: fabricated test result. Proposed treatment: no implementation implied. Verified bank result: **none**.
+## Evidence labels
+Scenario assumption: fictional architecture, counts or controls. Simulated observation: invented test result. Proposed treatment: planned, not implemented.
 
-The scenario is intentionally incomplete in operation: a backup-chain gap, two MFA exceptions, missing endpoint agents, log-source gaps and failed recovery timing generate linked issues. Other control weaknesses are risk hypotheses to validate, not automatically audit findings. Legal applicability and reporting deadlines remain unresolved implementation requirements.
+The scenario includes these control weaknesses: a backup-chain gap, two MFA exceptions, missing endpoint agents, log-source gaps and failed recovery timing generate linked issues. Other control weaknesses are risk hypotheses to validate, not automatically audit findings. Legal applicability and reporting deadlines remain unresolved implementation requirements.

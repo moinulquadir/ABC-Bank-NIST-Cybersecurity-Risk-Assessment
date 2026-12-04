@@ -11,7 +11,7 @@ IA-2 covers organizational users; IA-2(1)/(2) provide MFA enhancements for privi
 
 Mapping is many-to-many and partial. The risk traceability CSV selects a principal outcome; the Profile and catalog add other relevant relationships. Implementers must define control parameters, scope, enhancements and evidence independently. Project policy SLAs, retention assumptions, review frequencies and recovery objectives are proposed bank choices, not NIST-prescribed or statutory requirements. Applicability of banking laws and regulator instructions remains a Legal/Compliance determination.
 
-## Banking realism sources consulted in this revision
+## Banking sources consulted
 
 - [NIST IR 8286A Rev. 1](https://csrc.nist.gov/pubs/ir/8286/a/r1/final): scenario-based identification and likelihood/impact documentation for enterprise risk management. Applied as method guidance; no copied bank model or quantitative probability is claimed.
 - [NIST IR 8286D](https://csrc.nist.gov/pubs/ir/8286/d/upd1/final): BIA informs risk prioritization. Recovery objectives here are fictional design assumptions, not values prescribed by NIST.
